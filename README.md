@@ -5,12 +5,46 @@ I build tools for American Sign Language practice, computer vision, and local AI
 [Portfolio](https://forrestmoulin.com/) · [LinkedIn](https://www.linkedin.com/in/moulinf/)
 
 <!-- stats:start -->
-**79 stars** · **20 forks** across [69 public, non-fork repositories](https://github.com/heyfoz?tab=repositories&type=source).
+[![79 stars](./media/stats/stars.svg)](https://github.com/heyfoz?tab=repositories&type=source&sort=stargazers) [![20 forks](./media/stats/forks.svg)](https://github.com/search?q=user%3Aheyfoz+is%3Apublic+fork%3Afalse&type=repositories&s=forks&o=desc) [![69 public repos, excluding forks](./media/stats/repos.svg)](https://github.com/heyfoz?tab=repositories&type=source)
 <!-- stats:end -->
 
-| [Gestique](https://gestique.io/coach) | [Model Workbench](https://github.com/heyfoz/model-workbench) |
-| :--- | :--- |
-| <a href="https://gestique.io/coach"><img src="./media/gestique.gif" width="420" alt="Gestique’s 3D avatars signing a welcome sequence."></a> | <a href="https://github.com/heyfoz/model-workbench"><img src="https://raw.githubusercontent.com/heyfoz/model-workbench/main/docs/workbench-demo.gif" width="420" alt="Qwen and SmolLM2 answering the same bookshop naming prompt in Model Workbench."></a> |
-| Practice a sign with a 3D avatar. | Compare two local models on the same prompt. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gestique.io/coach"><img src="./media/gestique.gif" width="100%" alt="Gestique’s 3D avatars signing a welcome sequence."></a><br>
+      <a href="https://gestique.io/coach"><strong>Gestique</strong></a><br>
+      Practice ASL with a 3D signer.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/heyfoz/model-workbench"><img src="https://raw.githubusercontent.com/heyfoz/model-workbench/main/docs/workbench-demo.gif" width="100%" alt="Two local models answering the same bookshop naming prompt."></a><br>
+      <a href="https://github.com/heyfoz/model-workbench"><strong>Model Workbench</strong></a><br>
+      Compare local models on one prompt.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/heyfoz/hand-and-body-rigs"><img src="./media/hand-rigs.gif" width="100%" alt="Left and right 3D hand rigs opening and curling their fingers."></a><br>
+      <a href="https://github.com/heyfoz/hand-and-body-rigs"><strong>Hand &amp; Body Rigs</strong></a><br>
+      Pose articulated hands and characters.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://forrestmoulin.com/tab-recorder/index.html"><img src="./media/tab-recorder.jpg" width="100%" alt="A recorded browser tab next to its timestamped transcript."></a><br>
+      <a href="https://forrestmoulin.com/tab-recorder/index.html"><strong>Tab Recorder</strong></a><br>
+      Capture a tab and export captions.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/heyfoz/nodejs-mediapipe"><img src="./media/hand-tracking.jpg" width="100%" alt="Detected hand joints and a face mesh drawn from a camera frame."></a><br>
+      <a href="https://github.com/heyfoz/nodejs-mediapipe"><strong>Hand Tracking</strong></a><br>
+      Track hands and faces in the browser.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://heyfoz.github.io/parse-pdf/"><img src="./media/parse-pdf.jpg" width="100%" alt="Two sample PDFs successfully merged into a workshop packet."></a><br>
+      <a href="https://heyfoz.github.io/parse-pdf/"><strong>Parse PDF</strong></a><br>
+      Merge forms and read scanned pages.
+    </td>
+  </tr>
+</table>
 
-[Hand tracking](https://github.com/heyfoz/nodejs-mediapipe) · [PDF tools](https://heyfoz.github.io/parse-pdf/) · [Offline captions](https://github.com/heyfoz/python-openai-whisper)
+[Offline captions](https://github.com/heyfoz/python-openai-whisper)
