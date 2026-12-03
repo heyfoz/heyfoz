@@ -55,7 +55,8 @@ for key, value, label, color, icon, label_width, url in metrics:
     if not path.exists() or path.read_text(encoding="utf-8") != svg:
         path.write_text(svg, encoding="utf-8")
     alt = f"{value:,} {label}" + (", excluding forks" if key == "repos" else "")
-    links.append(f"[![{alt}](./{path.as_posix()})]({url})")
+    image = f"https://raw.githubusercontent.com/{owner}/{owner}/HEAD/{path.as_posix()}?count={value}"
+    links.append(f"[![{alt}]({image})]({url})")
 
 updated = f"{before}{start}\n{' '.join(links)}\n{end}{after}"
 if content != updated:
