@@ -5,7 +5,7 @@ I build tools for American Sign Language practice, computer vision, and local AI
 [Portfolio](https://forrestmoulin.com/) · [LinkedIn](https://www.linkedin.com/in/moulinf/)
 
 <!-- stats:start -->
-[![79 stars](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/stars.svg?count=79)](https://github.com/heyfoz?tab=repositories&type=source&sort=stargazers) [![20 forks](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/forks.svg?count=20)](https://github.com/search?q=user%3Aheyfoz+is%3Apublic+fork%3Afalse&type=repositories&s=forks&o=desc) [![70 public repos, excluding forks](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/repos.svg?count=70)](https://github.com/heyfoz?tab=repositories&type=source)
+[![79 stars](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/stars.svg?count=79)](https://github.com/heyfoz?tab=repositories&type=source&sort=stargazers) [![20 forks](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/forks.svg?count=20)](https://github.com/search?q=user%3Aheyfoz+is%3Apublic+fork%3Afalse&type=repositories&s=forks&o=desc) [![71 public repos, excluding forks](https://raw.githubusercontent.com/heyfoz/heyfoz/HEAD/media/stats/repos.svg?count=71)](https://github.com/heyfoz?tab=repositories&type=source)
 <!-- stats:end -->
 
 <table>
